@@ -13,10 +13,10 @@
 I'm a **B.Tech CSE (AI/ML)** student at Galgotias University who likes building practical things with AI, automation and security.
 
 <!--NOW:START-->
-- 🔭 **Working on:** VulnHub, an AI-powered web vulnerability scanner
-- 🌱 **Learning:** Web3 and blockchain fundamentals
+- 🔭 **Working on:** AI and Machine Learning projects
+- 🌱 **Learning:** AI agents and automation
 - 👯 **Looking to collaborate on:** Open-source GenAI, LLM and NLP projects
-- 💬 **Ask me about:** Python, AI agents, automation and web security
+- 💬 **Ask me about:** Python, full-stack development, ML, LLMs and NLP
 <!--NOW:END-->
 
 ## 🚀 Mission: contributions
