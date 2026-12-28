@@ -13,6 +13,10 @@
 I'm a **B.Tech CSE (AI/ML)** student at Galgotias University who likes building practical things with AI, automation and security.
 
 <!--NOW:START-->
+- 🔭 **Working on:** VulnHub, an AI-powered web vulnerability scanner
+- 🌱 **Learning:** Web3 and blockchain fundamentals
+- 👯 **Looking to collaborate on:** Open-source GenAI, LLM and NLP projects
+- 💬 **Ask me about:** Python, AI agents, automation and web security
 <!--NOW:END-->
 
 ## 🚀 Mission: contributions
@@ -30,11 +34,17 @@ I'm a **B.Tech CSE (AI/ML)** student at Galgotias University who likes building 
 ## ⚡ Latest episodes
 
 <!--ACTIVITY:START-->
+- The next episode is loading...
 <!--ACTIVITY:END-->
 
 ## 🆕 Fresh off the press
 
 <!--REPOS:START-->
+- [**Yamini-portfolio**](https://github.com/Yami-gaur04/Yamini-portfolio) · HTML · ⭐ 0
+- [**Leetcode**](https://github.com/Yami-gaur04/Leetcode) · Java · ⭐ 0
+- [**PM-2.5-PREDICTION**](https://github.com/Yami-gaur04/PM-2.5-PREDICTION) · Python · ⭐ 0
+- [**pixel-perfect-picture-275**](https://github.com/Yami-gaur04/pixel-perfect-picture-275) · TypeScript · ⭐ 0
+- [**dermat**](https://github.com/Yami-gaur04/dermat) · Docs · ⭐ 0
 <!--REPOS:END-->
 
 ## 🧭 Journey
