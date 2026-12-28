@@ -83,7 +83,7 @@ def cover(photo, streak):
     b += f'</g><rect x="500" y="145" width="360" height="260" fill="none" stroke="{INK}" stroke-width="6"/>'
     bubble = (f'<ellipse cx="250" cy="215" rx="200" ry="65" fill="#fff" stroke="{INK}" stroke-width="4"/>'
               f'<path d="M420 250L500 290L385 265" fill="#fff" stroke="{INK}" stroke-width="4"/>'
-              + text(250, 208, f"I'M @{USER.upper()}.", 22, font=SANS, extra='text-anchor="middle" font-weight="bold"')
+             + text(250, 208, "I'M YAMINI GAUR.", 22, font=SANS, extra='text-anchor="middle" font-weight="bold"')
               + text(250, 240, "WELCOME TO MY GITHUB!", 22, font=SANS, extra='text-anchor="middle" font-weight="bold"'))
     b += f'<g>{bubble}<animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3s" repeatCount="indefinite"/></g>'
     import math
