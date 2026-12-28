@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.svg" width="100%" alt="Yamini Gaur, comic cover"/>
+<img src="assets/cover.svg?v=2" width="100%" alt="Yamini Gaur, comic cover"/>
 
 [Portfolio](https://yaminigaur.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yamini-gaur-5a26a6357/) · [LeetCode](https://leetcode.com/u/Yamini_2025/) · [Email](mailto:yaminigaur024@gmail.com)
 
