@@ -1,8 +1,8 @@
 <!--SYNC:hero:START-->
 <a href="https://yaminigaur.vercel.app/">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/hero-mobile.svg?v=a708d571">
-  <img src="assets/generated/hero.svg?v=4c71d24f" width="100%" alt="Hi, I&#x27;m Yamini Gaur! CSE (AI &amp; ML) · Developer · Builder. I turn ideas into things that work.">
+  <source media="(max-width: 600px)" srcset="assets/generated/hero-mobile.svg?v=e9972f15">
+  <img src="assets/generated/hero.svg?v=ee3add96" width="100%" alt="Hi, I&#x27;m Yamini Gaur! CSE (AI &amp; ML) · Developer · Builder. I turn ideas into things that work.">
 </picture>
 </a>
 <!--SYNC:hero:END-->
@@ -23,8 +23,8 @@
 
 <!--SYNC:stats:START-->
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=94001d83">
-  <img src="assets/generated/stats.svg?v=62a51eaf" width="100%" alt="Developer stats from GitHub">
+  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=2407fc2d">
+  <img src="assets/generated/stats.svg?v=e3c01076" width="100%" alt="Developer stats from GitHub">
 </picture>
 <!--SYNC:stats:END-->
 
@@ -38,20 +38,22 @@
 <!--SYNC:projects:START-->
 <picture>
   <source media="(max-width: 600px)" srcset="assets/generated/projects-title-mobile.svg?v=3767beb3">
-  <img src="assets/generated/projects-title.svg?v=98d7a31d" width="100%" alt="Things I&#x27;ve built: featured projects">
+  <img src="assets/generated/projects-title.svg?v=d99da4c2" width="100%" alt="Things I&#x27;ve built: featured projects">
 </picture>
 <p align="center">
-<a href="https://github.com/Yami-gaur04/PM-2.5-PREDICTION"><img src="assets/generated/project-1.svg?v=709c0b70" width="400" alt="AirWatch India: Nationwide, coordinate-based PM2.5 prediction from satellite AOD, weather and CPCB/OpenAQ ground data."></a>
-<a href="https://github.com/Yami-gaur04/Vulnerability-Knowledge-Hub-VoidErr"><img src="assets/generated/project-2.svg?v=6ab4fcd5" width="400" alt="VulnHub: AI-powered web vulnerability scanner with Gemini explanations, fixes, CVSS scores and PDF reports."></a>
-<a href="https://github.com/Yami-gaur04/Meeting_Ops"><img src="assets/generated/project-3.svg?v=3c71f9db" width="400" alt="Meeting Agent: Agentic AI automation: meeting access, recording, transcription and summaries. Group project; I helped with the core backend."></a>
+<a href="https://github.com/Yami-gaur04/Vulnerability-Knowledge-Hub-VoidErr"><img src="assets/generated/project-1.svg?v=acd79ab0" width="400" alt="Vulnerability-Knowledge-Hub-VoidErr: repository"></a>
+<a href="https://github.com/Yami-gaur04/AIRWATCH-INDIA"><img src="assets/generated/project-2.svg?v=2af5e0d3" width="400" alt="AIRWATCH-INDIA: ﻿# AirWatch India 🛰️ ### Satellite-Based PM2.5 Estimation using INSAT AOD and ML"></a>
+<a href="https://github.com/Yami-gaur04/Leetcode"><img src="assets/generated/project-3.svg?v=da1b2f3b" width="400" alt="Leetcode: A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)"></a>
+<a href="https://github.com/Yami-gaur04/Yamini-portfolio"><img src="assets/generated/project-4.svg?v=8ba2102e" width="400" alt="Yamini-portfolio: Static HTML portfolio with CSS and JavaScript animations and a Firebase Firestore contact form."></a>
+<a href="https://github.com/firstcontributions/first-contributions"><img src="assets/generated/project-5.svg?v=48c6601e" width="400" alt="first-contributions: 🚀✨ Help beginners to contribute to open source projects"></a>
 </p>
 <!--SYNC:projects:END-->
 
 <!--SYNC:universe:START-->
 <a href="https://github.com/Yami-gaur04">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=6dc0dbc4">
-  <img src="assets/generated/universe.svg?v=2bb8dd32" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
+  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=59cd135e">
+  <img src="assets/generated/universe.svg?v=63f56edb" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
 </picture>
 </a>
 <!--SYNC:universe:END-->
@@ -59,8 +61,8 @@
 <!--SYNC:beyond:START-->
 <a href="https://leetcode.com/u/Yamini_2025/">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/beyond-mobile.svg?v=22914873">
-  <img src="assets/generated/beyond.svg?v=48b1c039" width="100%" alt="Coding beyond GitHub: LeetCode profile and 50 Days of Coding Badge">
+  <source media="(max-width: 600px)" srcset="assets/generated/beyond-mobile.svg?v=10e8aadb">
+  <img src="assets/generated/beyond.svg?v=738e15d5" width="100%" alt="Coding beyond GitHub: LeetCode profile and 50 Days of Coding Badge">
 </picture>
 </a>
 <!--SYNC:beyond:END-->
@@ -90,9 +92,11 @@
 - **Libraries:** NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, OpenCV, NLTK, Transformers, Requests, BeautifulSoup
 - **Tools:** Git, GitHub, Docker, Firebase, Figma, Google Colab, Google Cloud, DVWA
 - **Visualization:** Chart.js, Leaflet.js
-- **Project:** [AirWatch India](https://github.com/Yami-gaur04/PM-2.5-PREDICTION) Nationwide, coordinate-based PM2.5 prediction from satellite AOD, weather and CPCB/OpenAQ ground data.
-- **Project:** [VulnHub](https://github.com/Yami-gaur04/Vulnerability-Knowledge-Hub-VoidErr) AI-powered web vulnerability scanner with Gemini explanations, fixes, CVSS scores and PDF reports.
-- **Project:** [Meeting Agent](https://github.com/Yami-gaur04/Meeting_Ops) Agentic AI automation: meeting access, recording, transcription and summaries. Group project; I helped with the core backend.
+- **Project:** [Vulnerability-Knowledge-Hub-VoidErr](https://github.com/Yami-gaur04/Vulnerability-Knowledge-Hub-VoidErr) 
+- **Project:** [AIRWATCH-INDIA](https://github.com/Yami-gaur04/AIRWATCH-INDIA) ﻿# AirWatch India 🛰️ ### Satellite-Based PM2.5 Estimation using INSAT AOD and ML
+- **Project:** [Leetcode](https://github.com/Yami-gaur04/Leetcode) A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+- **Project:** [Yamini-portfolio](https://github.com/Yami-gaur04/Yamini-portfolio) Static HTML portfolio with CSS and JavaScript animations and a Firebase Firestore contact form.
+- **Project:** [first-contributions](https://github.com/firstcontributions/first-contributions) 🚀✨ Help beginners to contribute to open source projects
 
 [GitHub](https://github.com/Yami-gaur04) · [LinkedIn](https://www.linkedin.com/in/yamini-gaur-5a26a6357/) · [LeetCode](https://leetcode.com/u/Yamini_2025/) · [Email](mailto:yaminigaur024@gmail.com) · [Portfolio](https://yaminigaur.vercel.app/)
 
