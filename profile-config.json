@@ -7,10 +7,10 @@
   "introduction": "I'm a Computer Science undergraduate specializing in AI & ML, interested in building practical software solutions and intelligent systems.",
   "highlights": ["AI/ML", "Python", "Full-Stack Development", "Backend", "AI Agents", "LLMs"],
   "ticker": ["machine learning", "automation", "web security", "AI agents", "generative AI"],
-  "interests": [
-    {"label": "Building", "title": "AI Automations", "text": "Workflows that take repetitive, multi-step work off people's plates."},
-    {"label": "Exploring", "title": "AI Agents", "text": "Agentic systems that plan, use tools and act."},
-    {"label": "Learning", "title": "LLMs, RAG & GenAI", "text": "Grounded, useful applications of large language models."},
+   "interests": [
+    {"label": "Building", "title": "LLMs, RAG & GenAI", "text": "AI apps and automations powered by LLMs, retrieval and generative AI."},
+    {"label": "Learning", "title": "AI Agents", "text": "Agents that plan, use tools and complete multi-step tasks."},
+    {"label": "Exploring", "title": "AI Automation & more", "text": "Agentic workflows, MCP, multimodal AI and small language models."},
     {"label": "Open to", "title": "Open source", "text": "Python, Full-Stack, ML, NLP and GenAI collaborations. Let's build one together."}
   ],
   "skills": {
