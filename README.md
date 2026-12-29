@@ -23,16 +23,43 @@
 
 <!--SYNC:stats:START-->
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=c4a1caf4">
-  <img src="assets/generated/stats.svg?v=5af2c945" width="100%" alt="Developer stats from GitHub">
+  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=89c73b8b">
+  <img src="assets/generated/stats.svg?v=f3a83c75" width="100%" alt="Developer stats from GitHub">
 </picture>
 <!--SYNC:stats:END-->
 
 <!--SYNC:arsenal:START-->
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/arsenal-mobile.svg?v=66d09d6a">
-  <img src="assets/generated/arsenal.svg?v=4df0cf65" width="100%" alt="Tech arsenal: Machine Learning, Deep Learning, NLP, LLMs, RAG, GenAI, Random Forest, XGBoost, Python, Java, C++, SQL, JavaScript, HTML, CSS, FastAPI, Flask, Spring Boot, React, Selenium, REST APIs, NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, OpenCV, NLTK, Transformers, Requests, BeautifulSoup, Git, GitHub, Docker, Firebase, Figma, Google Colab, Google Cloud, DVWA, Chart.js, Leaflet.js">
-</picture>
+<img src="assets/generated/arsenal-title.svg?v=765398db" height="56" alt="My Tech Arsenal">
+<p align="center">
+<img src="assets/generated/icon-python.svg?v=ca3b3148" width="40" height="40" alt="Python" title="Python">
+<img src="assets/generated/icon-java.svg?v=c69c5d9e" width="40" height="40" alt="Java" title="Java">
+<img src="assets/generated/icon-cplusplus.svg?v=f3c44bed" width="40" height="40" alt="C++" title="C++">
+<img src="assets/generated/icon-sql.svg?v=03cd20f0" width="40" height="40" alt="SQL" title="SQL">
+<img src="assets/generated/icon-javascript.svg?v=db68dcb1" width="40" height="40" alt="JavaScript" title="JavaScript">
+<img src="assets/generated/icon-html5.svg?v=36b9da6a" width="40" height="40" alt="HTML" title="HTML">
+<img src="assets/generated/icon-css3.svg?v=4eeba6e4" width="40" height="40" alt="CSS" title="CSS">
+<img src="assets/generated/icon-fastapi.svg?v=4d4537c6" width="40" height="40" alt="FastAPI" title="FastAPI">
+<img src="assets/generated/icon-flask.svg?v=5d9b6bb8" width="40" height="40" alt="Flask" title="Flask">
+<img src="assets/generated/icon-spring.svg?v=30069eb4" width="40" height="40" alt="Spring Boot" title="Spring Boot">
+<img src="assets/generated/icon-react.svg?v=6e13454d" width="40" height="40" alt="React" title="React">
+<img src="assets/generated/icon-selenium.svg?v=796a1f40" width="40" height="40" alt="Selenium" title="Selenium">
+<img src="assets/generated/icon-numpy.svg?v=e675cafb" width="40" height="40" alt="NumPy" title="NumPy">
+<img src="assets/generated/icon-pandas.svg?v=a2ecee31" width="40" height="40" alt="Pandas" title="Pandas">
+<img src="assets/generated/icon-matplotlib.svg?v=c3c68bd6" width="40" height="40" alt="Matplotlib" title="Matplotlib">
+<img src="assets/generated/icon-scikitlearn.svg?v=6916cddc" width="40" height="40" alt="Scikit-learn" title="Scikit-learn">
+<img src="assets/generated/icon-opencv.svg?v=1cc8f1f2" width="40" height="40" alt="OpenCV" title="OpenCV">
+<img src="assets/generated/icon-huggingface.svg?v=db399383" width="40" height="40" alt="Transformers" title="Transformers">
+<img src="assets/generated/icon-git.svg?v=e0634559" width="40" height="40" alt="Git" title="Git">
+<img src="assets/generated/icon-github.svg?v=57491e69" width="40" height="40" alt="GitHub" title="GitHub">
+<img src="assets/generated/icon-docker.svg?v=d2c06dea" width="40" height="40" alt="Docker" title="Docker">
+<img src="assets/generated/icon-firebase.svg?v=20266fb7" width="40" height="40" alt="Firebase" title="Firebase">
+<img src="assets/generated/icon-figma.svg?v=380a82ba" width="40" height="40" alt="Figma" title="Figma">
+<img src="assets/generated/icon-googlecolab.svg?v=5dd3ac9a" width="40" height="40" alt="Google Colab" title="Google Colab">
+<img src="assets/generated/icon-googlecloud.svg?v=e91b83d6" width="40" height="40" alt="Google Cloud" title="Google Cloud">
+<img src="assets/generated/icon-chartdotjs.svg?v=3dbbac6f" width="40" height="40" alt="Chart.js" title="Chart.js">
+<img src="assets/generated/icon-leaflet.svg?v=2ddfc56c" width="40" height="40" alt="Leaflet.js" title="Leaflet.js">
+</p>
+<p align="center">Machine Learning · Deep Learning · NLP · LLMs · RAG · GenAI · Random Forest · XGBoost · REST APIs · Seaborn · NLTK · Requests · BeautifulSoup · DVWA</p>
 <!--SYNC:arsenal:END-->
 
 <!--SYNC:projects:START-->
@@ -52,8 +79,8 @@
 <!--SYNC:universe:START-->
 <a href="https://github.com/Yami-gaur04">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=1827ab3a">
-  <img src="assets/generated/universe.svg?v=c2a6fbc8" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
+  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=633040ee">
+  <img src="assets/generated/universe.svg?v=e0799948" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
 </picture>
 </a>
 <!--SYNC:universe:END-->
