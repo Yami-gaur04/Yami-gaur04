@@ -340,8 +340,8 @@ class Art:
         gy = 150 if m else 140
         grid_h = 7 * step
         h = gy + grid_h + (90 if m else 70)
-        levels = {"NONE": "#1b2230", "FIRST_QUARTILE": "#0e4429", "SECOND_QUARTILE": "#006d32",
-                  "THIRD_QUARTILE": "#26a641", "FOURTH_QUARTILE": "#39d353"}
+        levels = {"NONE": "#151b23", "FIRST_QUARTILE": "#033a16", "SECOND_QUARTILE": "#196c2e",
+                  "THIRD_QUARTILE": "#2ea043", "FOURTH_QUARTILE": "#56d364"}
         b = self.heading(w, "My coding universe", "to infinity!")
         b += self.rect(4, 86, w - 8, h - 90, c["space"], 14, 5)
         for i in range(70):
