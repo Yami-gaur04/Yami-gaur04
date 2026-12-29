@@ -16,15 +16,15 @@
 
 <!--SYNC:now:START-->
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/now-mobile.svg?v=57287bc7">
-  <img src="assets/generated/now.svg?v=b66b26ad" width="100%" alt="Currently building and exploring: AI Automations, AI Agents, LLMs, RAG &amp; GenAI, Open source">
+  <source media="(max-width: 600px)" srcset="assets/generated/now-mobile.svg?v=bbd8f601">
+  <img src="assets/generated/now.svg?v=429121a0" width="100%" alt="Currently building and exploring: LLMs, RAG &amp; GenAI, AI Agents, AI Automation &amp; more, Open source">
 </picture>
 <!--SYNC:now:END-->
 
 <!--SYNC:stats:START-->
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=33d36cfc">
-  <img src="assets/generated/stats.svg?v=5df57213" width="100%" alt="Developer stats from GitHub">
+  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=c4a1caf4">
+  <img src="assets/generated/stats.svg?v=5af2c945" width="100%" alt="Developer stats from GitHub">
 </picture>
 <!--SYNC:stats:END-->
 
@@ -52,8 +52,8 @@
 <!--SYNC:universe:START-->
 <a href="https://github.com/Yami-gaur04">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=277945bd">
-  <img src="assets/generated/universe.svg?v=0acd6140" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
+  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=1827ab3a">
+  <img src="assets/generated/universe.svg?v=c2a6fbc8" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
 </picture>
 </a>
 <!--SYNC:universe:END-->
