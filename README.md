@@ -23,8 +23,8 @@
 
 <!--SYNC:stats:START-->
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=510c04e5">
-  <img src="assets/generated/stats.svg?v=a57cad4a" width="100%" alt="Developer stats from GitHub">
+  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=b4ffcbea">
+  <img src="assets/generated/stats.svg?v=3fb99214" width="100%" alt="Developer stats from GitHub">
 </picture>
 <!--SYNC:stats:END-->
 
@@ -52,8 +52,8 @@
 <!--SYNC:universe:START-->
 <a href="https://github.com/Yami-gaur04">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=5061f5a5">
-  <img src="assets/generated/universe.svg?v=ce6569bb" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
+  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=c3c56f7e">
+  <img src="assets/generated/universe.svg?v=0e4ecc79" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
 </picture>
 </a>
 <!--SYNC:universe:END-->
