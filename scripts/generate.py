@@ -42,8 +42,31 @@ def build(cfg, data, photo, lc):
     md["now"] = picture("now", lambda w: art.now(w, cfg),
                         "Currently building and exploring: " + ", ".join(i["title"] for i in cfg["interests"]))
     md["stats"] = picture("stats", lambda w: art.stats(w, data), "Developer stats from GitHub")
-    md["arsenal"] = picture("arsenal", lambda w: art.arsenal(w, cfg["skills"]),
-                            "Tech arsenal: " + ", ".join(s for v in cfg["skills"].values() for s in v))
+        # Arsenal: one image per logo, so hovering a logo shows its name
+    from render import ICONS, width
+    names = [s for group in cfg["skills"].values() for s in group]
+    tw = width("My Tech Arsenal", 36, "anton") + 48
+    head = art.rect(0, 8, tw, 56, "#a9c6dc") + art.t(24, 49, "My Tech Arsenal", 36, "#161616", "anton")
+    head += "".join(f'<path d="M{tw + 18 + i * 17} 56L{tw + 31 + i * 17} 18" stroke="#a9c6dc" stroke-width="6"/>' for i in range(3))
+    files["arsenal-title.svg"] = art.doc(int(tw) + 75, 72, head, "My Tech Arsenal")
+    logos, words = [], []
+    for s in names:
+        if s in ICONS:
+            body = art.icon(s, 4, 4, 36)
+            if s in ("GitHub", "Flask"):  # black logos need a light backing
+                body = '<circle cx="22" cy="22" r="21" fill="#fff"/>' + art.icon(s, 6, 6, 32)
+        elif s == "SQL":
+            body = ('<path d="M8 11V33A14 6 0 0 0 36 33V11Z" fill="#1b7fc4"/><ellipse cx="22" cy="11" rx="14" ry="6" fill="#6fc0f0"/>'
+                    + art.t(22, 32, "SQL", 12, "#fff", "anton", "middle"))
+        else:
+            words.append(s)
+            continue
+        name = f"icon-{ICONS.get(s, 'sql')}.svg"
+        files[name] = art.doc(44, 44, body, s)
+        logos.append(f'<img src="{ver(name)}" width="40" height="40" alt="{escape(s)}" title="{escape(s)}">')
+    md["arsenal"] = (f'<img src="{ver("arsenal-title.svg")}" height="56" alt="My Tech Arsenal">\n'
+                     '<p align="center">\n' + "\n".join(logos) + "\n</p>\n"
+                     '<p align="center">' + escape(" · ".join(words)) + "</p>")
 
     kicker = {"pinned": "pinned on GitHub", "recent": "latest repositories", "snapshot": "featured chapters"}
     block = picture("projects-title", lambda w: art.head(w, "Things I've built", kicker[data["projects_source"]]),
