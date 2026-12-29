@@ -274,30 +274,54 @@ class Art:
         return self.doc(w, h, b, "Developer stats: " + ", ".join(f"{l} {v}" for l, v, _ in rows))
 
     # ---------- E. arsenal ----------
+        # ---------- E. arsenal ----------
     def arsenal(self, w, skills):
         c, m = self.c, w < 600
-        label_w = 0 if m else 205
-        fills = [c["accent"], c["cool"], c["primary"], c["warm"], "#ffffff", c["primary"]]
-        b = self.heading(w, "My tech arsenal", "gear up!")
-        y = 92
-        for k, (group, items) in enumerate(skills.items()):
-            x0 = 22 + label_w
-            cx, cy, chips = x0, y + (52 if m else 14), ""
-            for s in items:
-                cw = width(s, 16, "grotesk") + 56
-                if cx + cw > w - 22 and cx > x0:
-                    cx, cy = x0, cy + 46
-                chips += self.panel(cx, cy, cw, 36, "#fff", 7, 2.5, 3) + self.icon(s, cx + 10, cy + 6, 24)
-                chips += self.t(cx + 42, cy + 24, s, 16)
-                cx += cw + 12
-            ph = cy + 36 + 16 - y
-            b += self.panel(5, y, w - 16, ph, c["paper"]) + self.dots(5, y, w - 16, ph, .07, 8)
-            tag_w = width(group.upper(), 22, "anton") + 28
-            b += self.rect(18, y + 14, tag_w, 34, fills[k % len(fills)], 4, 3)
-            b += self.t(32, y + 40, group.upper(), 22, "#fff" if k % len(fills) == 0 else c["ink"], "anton")
-            b += chips
-            y += ph + 18
-        return self.doc(w, y + 4, b, "Tech arsenal. " + ". ".join(f"{g}: {', '.join(i)}" for g, i in skills.items()))
+        names = [s for items in skills.values() for s in items]
+        logos = [s for s in names if s in ICONS or s == "SQL"]
+        words = [s for s in names if s not in logos]
+        size, gap = (30, 12) if m else (36, 11)
+        per = (w - 30 + gap) // (size + gap)
+        # heading
+        tw = width("My Tech Arsenal", 36, "anton") + 48
+        b = self.rect(0, 0, w, 10, c["space"])
+        b += self.rect(12, 16, tw, 56, "#a9c6dc")
+        b += self.t(36, 57, "My Tech Arsenal", 36, font="anton")
+        for i in range(3):
+            x = tw + 30 + i * 17
+            b += f'<path d="M{x} 64L{x + 13} 26" stroke="#a9c6dc" stroke-width="6"/>'
+        # centred rows of logos
+        y = 94
+        for r in range(0, len(logos), per):
+            row = logos[r:r + per]
+            x = (w - len(row) * (size + gap) + gap) / 2
+            for s in row:
+                if s == "SQL":
+                    mid = x + size / 2
+                    b += (f'<path d="M{x+4} {y+7}V{y+size-7}A{size/2-4} 6 0 0 0 {x+size-4} {y+size-7}V{y+7}Z" fill="#1b7fc4"/>'
+                          f'<ellipse cx="{mid}" cy="{y+7}" rx="{size/2-4}" ry="6" fill="#6fc0f0"/>')
+                    b += self.t(mid, y + size * .7, "SQL", size * .3, "#fff", "anton", "middle")
+                else:
+                    if s in ("GitHub", "Flask"):  # black logos need a light backing
+                        b += f'<circle cx="{x+size/2}" cy="{y+size/2}" r="{size/2+2}" fill="#fff"/>'
+                    b += self.icon(s, x, y, size)
+                x += size + gap
+            y += size + gap
+        # skills without a logo, as a centred text line
+        lines, cur = [], ""
+        for s in words:
+            trial = f"{cur} · {s}" if cur else s
+            if cur and width(trial, 15, "grotesk") > w - 40:
+                lines.append(cur)
+                cur = s
+            else:
+                cur = trial
+        lines += [cur] if cur else []
+        for i, line in enumerate(lines):
+            b += self.t(w / 2, y + 22 + i * 22, line, 15, "#fff", anchor="middle")
+        h = y + 22 + len(lines) * 22
+        back = self.rect(0, 0, w, h, c["space"], 12)
+        return self.doc(w, h, back + b, "Tech arsenal: " + ", ".join(names))
 
     # ---------- F. project cards ----------
     def project(self, w, i, p):
