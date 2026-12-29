@@ -23,15 +23,15 @@
 
 <!--SYNC:stats:START-->
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=b4ffcbea">
-  <img src="assets/generated/stats.svg?v=3fb99214" width="100%" alt="Developer stats from GitHub">
+  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=33d36cfc">
+  <img src="assets/generated/stats.svg?v=5df57213" width="100%" alt="Developer stats from GitHub">
 </picture>
 <!--SYNC:stats:END-->
 
 <!--SYNC:arsenal:START-->
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/arsenal-mobile.svg?v=e1f08658">
-  <img src="assets/generated/arsenal.svg?v=4f840812" width="100%" alt="Tech arsenal: Machine Learning, Deep Learning, NLP, LLMs, RAG, GenAI, Random Forest, XGBoost, Python, Java, C++, SQL, JavaScript, HTML, CSS, FastAPI, Flask, Spring Boot, React, Selenium, REST APIs, NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, OpenCV, NLTK, Transformers, Requests, BeautifulSoup, Git, GitHub, Docker, Firebase, Figma, Google Colab, Google Cloud, DVWA, Chart.js, Leaflet.js">
+  <source media="(max-width: 600px)" srcset="assets/generated/arsenal-mobile.svg?v=66d09d6a">
+  <img src="assets/generated/arsenal.svg?v=4df0cf65" width="100%" alt="Tech arsenal: Machine Learning, Deep Learning, NLP, LLMs, RAG, GenAI, Random Forest, XGBoost, Python, Java, C++, SQL, JavaScript, HTML, CSS, FastAPI, Flask, Spring Boot, React, Selenium, REST APIs, NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, OpenCV, NLTK, Transformers, Requests, BeautifulSoup, Git, GitHub, Docker, Firebase, Figma, Google Colab, Google Cloud, DVWA, Chart.js, Leaflet.js">
 </picture>
 <!--SYNC:arsenal:END-->
 
@@ -52,8 +52,8 @@
 <!--SYNC:universe:START-->
 <a href="https://github.com/Yami-gaur04">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=c3c56f7e">
-  <img src="assets/generated/universe.svg?v=0e4ecc79" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
+  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=277945bd">
+  <img src="assets/generated/universe.svg?v=0acd6140" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
 </picture>
 </a>
 <!--SYNC:universe:END-->
