@@ -1,8 +1,8 @@
 <!--SYNC:hero:START-->
 <a href="https://yaminigaur.vercel.app/">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/hero-mobile.svg?v=e9972f15">
-  <img src="assets/generated/hero.svg?v=ee3add96" width="100%" alt="Hi, I&#x27;m Yamini Gaur! CSE (AI &amp; ML) · Developer · Builder. I turn ideas into things that work.">
+  <source media="(max-width: 600px)" srcset="assets/generated/hero-mobile.svg?v=faff2333">
+  <img src="assets/generated/hero.svg?v=49eccff6" width="100%" alt="Hi, I&#x27;m Yamini Gaur! CSE (AI &amp; ML) · Developer · Builder. I turn ideas into things that work.">
 </picture>
 </a>
 <!--SYNC:hero:END-->
@@ -23,8 +23,8 @@
 
 <!--SYNC:stats:START-->
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=4277062a">
-  <img src="assets/generated/stats.svg?v=e716097d" width="100%" alt="Developer stats from GitHub">
+  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=c1ad9928">
+  <img src="assets/generated/stats.svg?v=fee9338c" width="100%" alt="Developer stats from GitHub">
 </picture>
 <!--SYNC:stats:END-->
 
@@ -72,15 +72,15 @@
 <a href="https://github.com/Yami-gaur04/AIRWATCH-INDIA"><img src="assets/generated/project-2.svg?v=2af5e0d3" width="400" alt="AIRWATCH-INDIA: ﻿# AirWatch India 🛰️ ### Satellite-Based PM2.5 Estimation using INSAT AOD and ML"></a>
 <a href="https://github.com/Yami-gaur04/Leetcode"><img src="assets/generated/project-3.svg?v=da1b2f3b" width="400" alt="Leetcode: A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)"></a>
 <a href="https://github.com/Yami-gaur04/Yamini-portfolio"><img src="assets/generated/project-4.svg?v=8ba2102e" width="400" alt="Yamini-portfolio: Static HTML portfolio with CSS and JavaScript animations and a Firebase Firestore contact form."></a>
-<a href="https://github.com/firstcontributions/first-contributions"><img src="assets/generated/project-5.svg?v=94ed5c5e" width="400" alt="first-contributions: 🚀✨ Help beginners to contribute to open source projects"></a>
+<a href="https://github.com/firstcontributions/first-contributions"><img src="assets/generated/project-5.svg?v=2077c798" width="400" alt="first-contributions: 🚀✨ Help beginners to contribute to open source projects"></a>
 </p>
 <!--SYNC:projects:END-->
 
 <!--SYNC:universe:START-->
 <a href="https://github.com/Yami-gaur04">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=bc9ce25e">
-  <img src="assets/generated/universe.svg?v=a6a39ca0" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
+  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=9b9e8ae9">
+  <img src="assets/generated/universe.svg?v=12c0a919" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
 </picture>
 </a>
 <!--SYNC:universe:END-->
@@ -88,8 +88,8 @@
 <!--SYNC:beyond:START-->
 <a href="https://leetcode.com/u/Yamini_2025/">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/beyond-mobile.svg?v=5588f7a8">
-  <img src="assets/generated/beyond.svg?v=b8274965" width="100%" alt="Coding beyond GitHub: LeetCode profile and 50 Days of Coding Badge">
+  <source media="(max-width: 600px)" srcset="assets/generated/beyond-mobile.svg?v=59cdba22">
+  <img src="assets/generated/beyond.svg?v=c1fe7047" width="100%" alt="Coding beyond GitHub: LeetCode profile and 50 Days of Coding Badge">
 </picture>
 </a>
 <!--SYNC:beyond:END-->
