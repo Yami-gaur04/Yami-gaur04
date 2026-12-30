@@ -72,15 +72,15 @@
 <a href="https://github.com/Yami-gaur04/AIRWATCH-INDIA"><img src="assets/generated/project-2.svg?v=2af5e0d3" width="400" alt="AIRWATCH-INDIA: ﻿# AirWatch India 🛰️ ### Satellite-Based PM2.5 Estimation using INSAT AOD and ML"></a>
 <a href="https://github.com/Yami-gaur04/Leetcode"><img src="assets/generated/project-3.svg?v=da1b2f3b" width="400" alt="Leetcode: A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)"></a>
 <a href="https://github.com/Yami-gaur04/Yamini-portfolio"><img src="assets/generated/project-4.svg?v=8ba2102e" width="400" alt="Yamini-portfolio: Static HTML portfolio with CSS and JavaScript animations and a Firebase Firestore contact form."></a>
-<a href="https://github.com/firstcontributions/first-contributions"><img src="assets/generated/project-5.svg?v=9d71bbb6" width="400" alt="first-contributions: 🚀✨ Help beginners to contribute to open source projects"></a>
+<a href="https://github.com/firstcontributions/first-contributions"><img src="assets/generated/project-5.svg?v=94ed5c5e" width="400" alt="first-contributions: 🚀✨ Help beginners to contribute to open source projects"></a>
 </p>
 <!--SYNC:projects:END-->
 
 <!--SYNC:universe:START-->
 <a href="https://github.com/Yami-gaur04">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=43e9f3f8">
-  <img src="assets/generated/universe.svg?v=90b8559c" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
+  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=bc9ce25e">
+  <img src="assets/generated/universe.svg?v=a6a39ca0" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
 </picture>
 </a>
 <!--SYNC:universe:END-->
