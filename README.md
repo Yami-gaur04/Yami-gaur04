@@ -1,8 +1,8 @@
 <!--SYNC:hero:START-->
 <a href="https://yaminigaur.vercel.app/">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/hero-mobile.svg?v=faff2333">
-  <img src="assets/generated/hero.svg?v=49eccff6" width="100%" alt="Hi, I&#x27;m Yamini Gaur! CSE (AI &amp; ML) · Developer · Builder. I turn ideas into things that work.">
+  <source media="(max-width: 600px)" srcset="assets/generated/hero-mobile.svg?v=5c6c1150">
+  <img src="assets/generated/hero.svg?v=9d1f6b3d" width="100%" alt="Hi, I&#x27;m Yamini Gaur! CSE (AI &amp; ML) · Developer · Builder. I turn ideas into things that work.">
 </picture>
 </a>
 <!--SYNC:hero:END-->
@@ -23,8 +23,8 @@
 
 <!--SYNC:stats:START-->
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=c1ad9928">
-  <img src="assets/generated/stats.svg?v=fee9338c" width="100%" alt="Developer stats from GitHub">
+  <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg?v=e476fd16">
+  <img src="assets/generated/stats.svg?v=a33e9846" width="100%" alt="Developer stats from GitHub">
 </picture>
 <!--SYNC:stats:END-->
 
@@ -72,15 +72,15 @@
 <a href="https://github.com/Yami-gaur04/AIRWATCH-INDIA"><img src="assets/generated/project-2.svg?v=2af5e0d3" width="400" alt="AIRWATCH-INDIA: ﻿# AirWatch India 🛰️ ### Satellite-Based PM2.5 Estimation using INSAT AOD and ML"></a>
 <a href="https://github.com/Yami-gaur04/Leetcode"><img src="assets/generated/project-3.svg?v=da1b2f3b" width="400" alt="Leetcode: A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)"></a>
 <a href="https://github.com/Yami-gaur04/Yamini-portfolio"><img src="assets/generated/project-4.svg?v=8ba2102e" width="400" alt="Yamini-portfolio: Static HTML portfolio with CSS and JavaScript animations and a Firebase Firestore contact form."></a>
-<a href="https://github.com/firstcontributions/first-contributions"><img src="assets/generated/project-5.svg?v=490996c6" width="400" alt="first-contributions: 🚀✨ Help beginners to contribute to open source projects"></a>
+<a href="https://github.com/firstcontributions/first-contributions"><img src="assets/generated/project-5.svg?v=bd9c9560" width="400" alt="first-contributions: 🚀✨ Help beginners to contribute to open source projects"></a>
 </p>
 <!--SYNC:projects:END-->
 
 <!--SYNC:universe:START-->
 <a href="https://github.com/Yami-gaur04">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=29cd57d8">
-  <img src="assets/generated/universe.svg?v=b1121303" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
+  <source media="(max-width: 600px)" srcset="assets/generated/universe-mobile.svg?v=ef655e48">
+  <img src="assets/generated/universe.svg?v=12d4e5aa" width="100%" alt="My coding universe: contribution heatmap with a travelling rocket">
 </picture>
 </a>
 <!--SYNC:universe:END-->
